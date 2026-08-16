@@ -1,0 +1,24 @@
+DEEPGRAM_API_KEY=
+GOOGLE_GENERATIVE_AI_API_KEY=
+
+# OpenRouter takes precedence over Gemini when both values are set.
+OPENROUTER_API_KEY=
+OPENROUTER_MODEL=deepseek/deepseek-v4-flash-0731
+
+# AI model selection (see Gemini model list)
+GEMINI_MODEL=gemini-flash-lite-latest
+
+# Better Auth
+BETTER_AUTH_SECRET=your-random-secret-here
+BETTER_AUTH_URL=http://localhost:8787
+
+# Comma-separated emails allowed to access /api/admin/* and the /admin UI
+ADMIN_EMAILS=you@example.com
+
+CF_ACCOUNT_ID=
+CF_GATEWAY_ID=
+CF_API_TOKEN=
+
+# Quota (dry-run consumption ON; enforcement OFF until billing is ready)
+QUOTA_ENFORCEMENT=false
+QUOTA_RECORD_CONSUMPTION=true

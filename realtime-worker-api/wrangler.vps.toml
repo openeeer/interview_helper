@@ -1,0 +1,14 @@
+name = "realtime-interview-api-vps"
+main = "src/index.ts"
+compatibility_date = "2025-03-25"
+compatibility_flags = ["nodejs_compat"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "realtime-interview-copilot-db"
+database_id = "local"
+migrations_dir = "drizzle"
+
+[vars]
+QUOTA_ENFORCEMENT = "false"
+QUOTA_RECORD_CONSUMPTION = "true"

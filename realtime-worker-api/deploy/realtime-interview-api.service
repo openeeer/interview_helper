@@ -1,0 +1,18 @@
+[Unit]
+Description=Realtime Interview Copilot API
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/opt/realtime-interview-api
+Environment=HOME=/root
+Environment=PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin
+ExecStart=/opt/realtime-interview-api/node_modules/.bin/wrangler dev --config wrangler.vps.toml --ip 127.0.0.1 --port 8787 --persist-to /var/lib/realtime-interview-api
+Restart=always
+RestartSec=5
+TimeoutStopSec=20
+
+[Install]
+WantedBy=multi-user.target
